@@ -1,0 +1,72 @@
+## Meta tags
+- id: "meta_title"
+  translation: "Dominik Žárský"
+- id: "meta_description"
+  translation: "DevOps konzultant specializující se na Azure DevOps, Kubernetes, CI/CD automatizaci a cloudovou infrastrukturu."
+- id: "meta_keywords"
+  translation: "DevOps, Azure DevOps, Kubernetes, CI/CD, Cloudová infrastruktura, Automatizace, Konzultant"
+- id: "meta_author"
+  translation: "Dominik Žárský"
+- id: "meta_image"
+  translation: "/img/general/og-image.jpg"
+
+## Header
+
+- id: "logo_alt"
+  translation: ""
+
+- id: "logo_text1"
+  translation: "Dominik Žárský"
+
+- id: "logo_text2"
+  translation: ""
+
+## General
+- id: "skipToMainContent"
+  translation: "Přejít na hlavní obsah"
+
+- id: "toggle_navigation"
+  translation: "Přepnout navigaci"
+
+## Footer
+- id: "footer_notice"
+  translation: "© Adritian. Svobodný Hugo theme od Adriána Morena Peñi."
+
+- id: "language"
+  translation: "Jazyk"
+
+- id: "toggle_theme"
+  translation: "Přepnout téma"
+
+- id: "theme_light"
+  translation: "☀️ Světlé"
+- id: "theme_dark"
+  translation: "🌑 Tmavé"
+- id: "theme_auto"
+  translation: "✨ Automaticky"
+
+## Homepage head title
+- id: "head_title"
+  translation: "Osobní webová stránka Dominika Žárského - DevOps konzultant a vývojář softwaru"
+
+- id: "head_description"
+  translation: "DevOps konzultant specializující se na Azure DevOps, Kubernetes, CI/CD automatizaci a cloudovou infrastrukturu."
+
+
+## Blog
+- id: "read_more"
+  translation: "Číst více"
+
+- id: "published_on"
+  translation: "Publikováno "
+
+- id: "continue_reading"
+  translation: "Pokračovat ve čtení"
+
+## 404 Page
+- id: "404_title"
+  translation: "Stránka nenalezena"
+- id: "404_description"
+  translation: "Omlouváme se, ale stránka, kterou hledáte, nebyla nalezena."
+- id: "404_button"
+  translation: "Zpět na domovskou stránku"

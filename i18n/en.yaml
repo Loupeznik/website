@@ -1,0 +1,73 @@
+## Meta tags
+- id: "meta_title"
+  translation: "Dominik Zarsky"
+- id: "meta_description"
+  translation: "DevOps Consultant specializing in Azure DevOps, Kubernetes, CI/CD automation, and cloud infrastructure."
+- id: "meta_keywords"
+  translation: "DevOps, Azure DevOps, Kubernetes, CI/CD, Cloud Infrastructure, Automation, Consultant"
+- id: "meta_author"
+  translation: "Dominik Zarsky"
+- id: "meta_image"
+  translation: "/img/general/og-image.jpg"
+
+## Header
+
+- id: "logo_alt"
+  translation: ""
+
+- id: "logo_text1"
+  translation: "Dominik Zarsky"
+
+- id: "logo_text2"
+  translation: ""
+
+## General
+- id: "skipToMainContent"
+  translation: "Skip to main content"
+
+- id: "toggle_navigation"
+  translation: "Toggle navigation"
+
+## Footer
+- id: "footer_notice"
+  translation: "© Adritian. Free Hugo theme by Adrián Moreno Peña."
+
+- id: "language"
+  translation: "Language"
+
+- id: "toggle_theme"
+  translation: "Toggle theme"
+
+- id: "theme_light"
+  translation: "☀️ Light"
+- id: "theme_dark"
+  translation: "🌑 Dark"
+- id: "theme_auto"
+  translation: "✨ Auto"
+
+## Homepage head title
+- id: "head_title"
+  translation: "Personal website of Dominik Žárský - DevOps Consultant & Software Developer"
+
+- id: "head_description"
+  translation: "DevOps Consultant specializing in Azure DevOps, Kubernetes, CI/CD automation, and cloud infrastructure."
+
+
+## Blog
+- id: "read_more"
+  translation: "Read more"
+
+- id: "published_on"
+  translation: "Published on "
+
+- id: "continue_reading"
+  translation: "Continue reading"
+
+## 404 Page
+- id: "404_title"
+  translation: "Page not found"
+- id: "404_description"  
+  translation: "Sorry, but the page you were looking for could not be found."
+- id: "404_button"
+  translation: "Back to homepage"
+

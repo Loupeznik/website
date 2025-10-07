@@ -1,0 +1,6 @@
+.showcase-section .platform-links.shortcode i,
+.showcase-section .platform-links.shortcode a i,
+.rad-showcase .platform-links.shortcode i,
+.rad-showcase .platform-links.shortcode a i {
+    font-size: 3rem !important;
+}
