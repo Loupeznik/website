@@ -14,18 +14,23 @@ Currently serving as a DevOps Consultant for two companies, specializing in CI/C
 - Creating pipelines and optimizing CI/CD processes in Azure DevOps and GitLab CI
 - Managing Windows and Linux servers in both on-premise and cloud environments
 - Working with Azure Cloud services
-- Operating and supporting applications running in Kubernetes
-- Automating infrastructure using Infrastructure as Code (IaC) tools like Terraform and ARM templates
-- Web application development (ASP.NET Core, Node.js, React)
+- Operating and supporting applications running in Kubernetes, including Helm chart creation
+- Automating infrastructure using Infrastructure as Code (IaC) tools (Terraform, ARM templates, Ansible)
+- Web application development (ASP.NET Core, React)
+- Developing automated scripts and tools (PowerShell, Python)
+- Implementing logging and monitoring solutions for cloud-native applications and infrastructure components (Prometheus, Grafana, OTLP, ELK, Application Insights)
 
 #### Notable experiences
 
 - Migrated legacy applications based on .NET Framework and React from on-premise to Azure App Service, improving scalability and reducing maintenance costs
+    - Technologies used: .NET Framework, React, Azure App Service, Azure DevOps, ARM templates, SQL Managed Instance
 - Implemented complete automation of bootstrapping and configuring fresh startup applications in .NET and React, reducing setup time from hours to minutes
+    - Technologies used: .NET 9, React, Azure DevOps, Helm, PostgreSQL, PowerShell, Azure Functions
 
 ### NSure s.r.o.
 - Managing, creating, and optimizing CI/CD pipelines and processes in Azure DevOps environment
 - Streamlining development workflows and deployment strategies
 - Implementing DevOps best practices across the organization
+- Installing and managing virtual servers on Linux OS
 
 This dual role allows me to work on diverse projects and continuously expand my expertise in modern DevOps practices and cloud technologies.

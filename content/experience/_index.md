@@ -2,9 +2,9 @@
 title: Experience
 ---
 
-Over 3 years of professional experience in software development and DevOps consulting, specializing in cloud infrastructure management, CI/CD automation, and modern development practices.
+Over 3 years of professional experience in software development and DevOps, specializing in cloud infrastructure management, CI/CD automation, and modern development practices using mainly .NET and React.
 
-My journey began as a Software Developer working with .NET technologies, evolving into DevOps engineering with a focus on Azure ecosystem, Kubernetes orchestration, and infrastructure automation. Currently serving as a DevOps Consultant for multiple companies, I help organizations optimize their development workflows, implement robust CI/CD pipelines, and manage scalable cloud infrastructure.
+My journey began as a Software Developer working with .NET technologies, evolving into a full-stack software developer and DevOps Engineer with a focus on Azure ecosystem, Kubernetes orchestration, and infrastructure automation. Currently serving as a DevOps Consultant for multiple companies, I help organizations optimize their development workflows, implement robust CI/CD pipelines, and manage scalable cloud infrastructure.
 
 ### Core Competencies
 

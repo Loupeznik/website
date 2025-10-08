@@ -21,7 +21,9 @@ Klíčové odpovědnosti zahrnovaly:
 
 Tato role znamenala můj přechod k DevOps praktikám a správě cloudové infrastruktury.
 
-#### Významné zkušenosti
+#### Úspěchy
 
-- Vyvinul centralizované řešení pro logování pomocí ELK stacku pro lepší monitoring a řešení problémů
-- Migroval aplikace do Azure Kubernetes Service (AKS) pro lepší škálovatelnost a spolehlivost
+- Vytvoření centralizované řešení pro logování pomocí ELK stacku pro lepší monitoring a řešení problémů
+    - Technologie: ELK Stack (Elasticsearch, Logstash, Kibana), Filebeat, OTLP, .NET Core
+- Migrace interních aplikací do Azure Kubernetes Service (AKS) pro lepší škálovatelnost a spolehlivost
+    - Technologie: Azure Kubernetes Service (AKS), Helm, Azure DevOps, Docker, .NET, SQL Server

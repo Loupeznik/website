@@ -22,16 +22,3 @@ draft = false
     form_method="POST"
     contact_form_rows="3"
 >}}
-
-{{< newsletter-section 
-    newsletter_title="Stay updated"
-    newsletter_placeholder="Enter your email"
-    newsletter_button="Subscribe"
-    newsletter_success_message="Thank you for subscribing!"
-    newsletter_error_message="Something went wrong, please try again."
-    newsletter_note="We respect your privacy and won't share your data."
-    form_action="/"
-    form_method="POST"
->}}
-
-

@@ -23,15 +23,5 @@ draft = false
     contact_form_rows="3"
 >}}
 
-{{< newsletter-section
-    newsletter_title="Zůstaňte v obraze"
-    newsletter_placeholder="Zadejte svůj e-mail"
-    newsletter_button="Přihlásit se k odběru"
-    newsletter_success_message="Děkujeme za přihlášení k odběru!"
-    newsletter_error_message="Něco se pokazilo, zkuste to prosím znovu."
-    newsletter_note="Respektujeme vaše soukromí a nebudeme sdílet vaše údaje."
-    form_action="/"
-    form_method="POST"
->}}
 
 
