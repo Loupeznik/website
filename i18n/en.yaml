@@ -47,7 +47,7 @@
 
 ## Homepage head title
 - id: "head_title"
-  translation: "Personal website of Dominik Žárský - DevOps Consultant & Software Developer"
+  translation: "Dominik Žárský - DevOps Consultant"
 
 - id: "head_description"
   translation: "DevOps Consultant specializing in Azure DevOps, Kubernetes, CI/CD automation, and cloud infrastructure."

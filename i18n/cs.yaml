@@ -47,7 +47,7 @@
 
 ## Homepage head title
 - id: "head_title"
-  translation: "Osobní webová stránka Dominika Žárského - DevOps konzultant a vývojář softwaru"
+  translation: "Dominik Žárský - DevOps konzultant"
 
 - id: "head_description"
   translation: "DevOps konzultant specializující se na Azure DevOps, Kubernetes, CI/CD automatizaci a cloudovou infrastrukturu."

@@ -17,6 +17,7 @@ draft = false
 {{< platform-links >}}
     {{< link icon="square-github" url="https://github.com/Loupeznik" >}}
     {{< link icon="linkedin" url="https://www.linkedin.com/in/dominik-zarsky/" >}}
+    {{< link icon="hashnode" url="https://hashnode.com/@loupeznik" >}}
 
 {{< /platform-links >}}
 
