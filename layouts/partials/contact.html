@@ -1,0 +1,236 @@
+{{/*
+  contact.html, custom override with Azure Function integration
+  Arguments:
+  sectionId: Optional argument to override the default HTML id for this section. */}}
+
+{{- $contextType := printf "%T" . -}}
+{{- $isShortcode := (eq $contextType "*hugolib.ShortcodeWithPage") -}}
+
+{{ $sectionId := "contact" }}
+{{ if $isShortcode }}
+  {{ with .Get "sectionId" }}
+    {{ $sectionId = . }}
+  {{ end }}
+{{ end }}
+
+{{/*---------------------------------------------- TITLE ------------------------------------------------*/}}
+{{ $title := "" }}
+{{ if $isShortcode }}
+  {{ $title = .Get "title" | default (i18n "contact_title") }}
+{{ else }}
+  {{ $title = i18n "contact_title" }}
+{{ end }}
+
+{{/*---------------------------------------------- FORM CONFIGURATION ------------------------------------------------*/}}
+{{ $form_action := "" }}
+{{ if $isShortcode }}
+  {{ $form_action = .Get "form_action" | default .Site.Data.homepage.contact.form_action }}
+{{ else }}
+  {{ $form_action = .Site.Data.homepage.contact.form_action }}
+{{ end }}
+
+{{/*---------------------------------------------- FORM FIELD PLACEHOLDERS ------------------------------------------------*/}}
+{{ $name_placeholder := "" }}
+{{ if $isShortcode }}
+  {{ $name_placeholder = .Get "contact_form_name" | default (.Get "name_placeholder") | default .Site.Data.homepage.contact.form_name_placeholder | default (i18n "contact_name_placeholder") }}
+{{ else }}
+  {{ $name_placeholder = .Site.Data.homepage.contact.form_name_placeholder | default (i18n "contact_name_placeholder") }}
+{{ end }}
+{{ $name_placeholder_attr := "" }}
+{{ if $name_placeholder }}
+  {{ $name_placeholder_attr = printf "placeholder=%q" $name_placeholder }}
+{{ end }}
+
+{{ $email_placeholder := "" }}
+{{ if $isShortcode }}
+  {{ $email_placeholder = .Get "contact_form_email" | default (.Get "email_placeholder") | default .Site.Data.homepage.contact.form_email_placeholder | default (i18n "contact_email_placeholder") }}
+{{ else }}
+  {{ $email_placeholder = .Site.Data.homepage.contact.form_email_placeholder | default (i18n "contact_email_placeholder") }}
+{{ end }}
+{{ $email_placeholder_attr := "" }}
+{{ if $email_placeholder }}
+  {{ $email_placeholder_attr = printf "placeholder=%q" $email_placeholder }}
+{{ end }}
+
+{{ $message_placeholder := "" }}
+{{ if $isShortcode }}
+  {{ $message_placeholder = .Get "contact_form_message" | default (.Get "message_placeholder") | default .Site.Data.homepage.contact.form_message_placeholder | default (i18n "contact_message_placeholder") }}
+{{ else }}
+  {{ $message_placeholder = .Site.Data.homepage.contact.form_message_placeholder | default (i18n "contact_message_placeholder") }}
+{{ end }}
+{{ $message_placeholder_attr := "" }}
+{{ if $message_placeholder }}
+  {{ $message_placeholder_attr = printf "placeholder=%q" $message_placeholder }}
+{{ end }}
+
+{{/*---------------------------------------------- TEXTAREA ROWS ------------------------------------------------*/}}
+{{ $message_rows := 2 }}
+{{ if $isShortcode }}
+  {{ $message_rows = .Get "contact_form_rows" | default (.Get "message_rows") | default 2 }}
+{{ end }}
+
+{{/*---------------------------------------------- BUTTON TEXT ------------------------------------------------*/}}
+{{ $button_text := "" }}
+{{ if $isShortcode }}
+  {{ $button_text = .Get "contact_button" | default (.Get "button_text") | default .Site.Data.homepage.contact.button_text | default (i18n "contact_button_text") }}
+{{ else }}
+  {{ $button_text = .Site.Data.homepage.contact.button_text | default (i18n "contact_button_text") }}
+{{ end }}
+
+{{/*---------------------------------------------- CONTACT INFORMATION FIELDS ------------------------------------------------*/}}
+{{ $phone := "" }}
+{{ $phone_display := "" }}
+{{ $email := "" }}
+{{ $location := "" }}
+{{ if $isShortcode }}
+  {{ $phone = .Get "contact_phone_number" | default (.Get "phone") | default .Site.Data.homepage.contact.phone }}
+  {{ $phone_display = .Get "contact_phone_number" | default (.Get "phone_display") | default .Site.Data.homepage.contact.phone_display | default $phone }}
+  {{ $email = .Get "contact_email_email" | default (.Get "email") | default .Site.Data.homepage.contact.email }}
+  {{ $location = .Get "contact_address_address" | default (.Get "location") | default .Site.Data.homepage.contact.location }}
+{{ else }}
+  {{ $phone = .Site.Data.homepage.contact.phone }}
+  {{ $phone_display = .Site.Data.homepage.contact.phone_display | default $phone }}
+  {{ $email = .Site.Data.homepage.contact.email }}
+  {{ $location = .Site.Data.homepage.contact.location }}
+{{ end }}
+
+{{/*---------------------------------------------- HEADING LABELS ------------------------------------------------*/}}
+{{ $phone_heading := "" }}
+{{ $email_heading := "" }}
+{{ $location_heading := "" }}
+{{ if $isShortcode }}
+  {{ $phone_heading = .Get "contact_phone_title" | default (.Get "phone_heading") | default .Site.Data.homepage.contact.phone_heading | default (i18n "contact_phone_heading") }}
+  {{ $email_heading = .Get "contact_email_title" | default (.Get "email_heading") | default .Site.Data.homepage.contact.email_heading | default (i18n "contact_email_heading") }}
+  {{ $location_heading = .Get "contact_address_title" | default (.Get "location_heading") | default .Site.Data.homepage.contact.location_heading | default (i18n "contact_location_heading") }}
+{{ else }}
+  {{ $phone_heading = .Site.Data.homepage.contact.phone_heading | default (i18n "contact_phone_heading") }}
+  {{ $email_heading = .Site.Data.homepage.contact.email_heading | default (i18n "contact_email_heading") }}
+  {{ $location_heading = .Site.Data.homepage.contact.location_heading | default (i18n "contact_location_heading") }}
+{{ end }}
+
+<section {{if $sectionId}} id="{{ $sectionId }}"{{end}} class="section section--contact pt-0">
+    <div class="container">
+        <div class="contact w-100">
+            <h2>{{ $title }}</h2>
+
+            <div class="row pt-2">
+                <div class="col-12 col-lg-7">
+                    <form id="contactForm" class="contact__form">
+                        <div class="row">
+                            <div class="col-12 col-sm-6">
+                                <input type="text" name="full_name" class="form-control" {{ $name_placeholder_attr | safeHTMLAttr }} required>
+                            </div>
+                            <div class="col-12 col-sm-6">
+                                <input type="email" name="email" class="form-control" {{ $email_placeholder_attr | safeHTMLAttr }} required>
+                            </div>
+                        </div>
+                        <div class="row pt-4">
+                            <div class="col-12">
+                                <textarea name="message" class="form-control" rows="{{ $message_rows }}" {{ $message_placeholder_attr | safeHTMLAttr }} required></textarea>
+                            </div>
+                        </div>
+                        <div class="row pt-4">
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary" id="submitBtn">{{ $button_text }}</button>
+                                <div id="formMessage" class="mt-3" style="display: none;"></div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="col-12 col-lg-5 contact__info">
+                    {{ if $phone }}
+                    <h3>{{ $phone_heading }}</h3>
+                    <span>{{ $phone | safeHTML }}</span>
+                    {{ end }}
+
+                    {{ if $email }}
+                    <h3>{{ $email_heading }}</h3>
+                    <span>{{ $email | safeHTML }}</span>
+                    {{ end }}
+
+                    {{ if $location }}
+                    <h3>{{ $location_heading }}</h3>
+                    <span>{{ $location | safeHTML }}</span>
+                    {{ end }}
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script>
+(function() {
+    const form = document.getElementById('contactForm');
+    const submitBtn = document.getElementById('submitBtn');
+    const formMessage = document.getElementById('formMessage');
+    const apiUrl = '{{ $form_action }}';
+    const buttonText = '{{ $button_text }}';
+
+    const lang = document.documentElement.lang || 'en';
+    const messages = {
+        en: {
+            sending: 'Sending...',
+            success: 'Message sent successfully! I\'ll get back to you soon.',
+            error: 'Failed to send message. Please try again or contact me directly via email.',
+            rateLimit: 'Too many requests. Please wait a few minutes before trying again.'
+        },
+        cs: {
+            sending: 'Odesílám...',
+            success: 'Zpráva byla úspěšně odeslána! Brzy se vám ozvu.',
+            error: 'Odeslání zprávy se nezdařilo. Zkuste to prosím znovu nebo mě kontaktujte přímo e-mailem.',
+            rateLimit: 'Příliš mnoho pokusů. Zkuste to prosím znovu za několik minut.'
+        }
+    };
+
+    const msg = messages[lang] || messages.en;
+
+    if (!form) return;
+
+    form.addEventListener('submit', async function(e) {
+        e.preventDefault();
+
+        submitBtn.disabled = true;
+        submitBtn.textContent = msg.sending;
+        formMessage.style.display = 'none';
+
+        const formData = {
+            full_name: form.full_name.value.trim(),
+            email: form.email.value.trim(),
+            message: form.message.value.trim()
+        };
+
+        try {
+            const response = await fetch(apiUrl, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify(formData)
+            });
+
+            const data = await response.json();
+
+            if (response.ok && data.success) {
+                formMessage.className = 'mt-3 alert alert-success';
+                formMessage.textContent = msg.success;
+                formMessage.style.display = 'block';
+                form.reset();
+            } else if (response.status === 429) {
+                formMessage.className = 'mt-3 alert alert-warning';
+                formMessage.textContent = msg.rateLimit;
+                formMessage.style.display = 'block';
+            } else {
+                throw new Error(data.error || 'Failed to send message');
+            }
+        } catch (error) {
+            console.error('Error sending message:', error);
+            formMessage.className = 'mt-3 alert alert-danger';
+            formMessage.textContent = msg.error;
+            formMessage.style.display = 'block';
+        } finally {
+            submitBtn.disabled = false;
+            submitBtn.textContent = buttonText;
+        }
+    });
+})();
+</script>
