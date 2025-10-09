@@ -8,7 +8,6 @@ location: "Česká republika"
 duration: "04/2022 - 12/2022"
 
 ---
-## DevOps Engineer
 
 Intenzivní práce s Azure DevOps, Kubernetes a Azure Cloud službami. Vedení implementace Elasticsearch a dalších pokročilých technologií pro zlepšení monitorování a logování systémů.
 

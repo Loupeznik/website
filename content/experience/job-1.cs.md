@@ -8,7 +8,6 @@ location: "Česká republika"
 duration: "05/2021 - 04/2022"
 
 ---
-## Vývojář softwaru
 
 Vývoj webových API na platformě .NET. Tato role položila základy mé kariéry ve vývoji softwaru a seznámila mě s moderními vývojovými postupy a architekturou aplikací na podnikové úrovni.
 

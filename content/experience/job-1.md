@@ -8,7 +8,6 @@ location: "Czech Republic"
 duration: "05/2021 - 04/2022"
 
 ---
-## Software Developer
 
 Development of web APIs on the .NET platform. This role provided the foundation for my career in software development and introduced me to modern development practices and enterprise-level application architecture.
 

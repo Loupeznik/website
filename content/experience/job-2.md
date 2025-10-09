@@ -8,7 +8,6 @@ location: "Czech Republic"
 duration: "04/2022 - 12/2022"
 
 ---
-## DevOps Engineer
 
 Worked extensively with Azure DevOps, Kubernetes, and Azure Cloud services. Led the implementation of Elasticsearch and other cutting-edge technologies to improve system monitoring and logging capabilities.
 
